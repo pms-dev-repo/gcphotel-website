@@ -1,0 +1,48 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #101c29;
+  color: #f3f6f8;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  margin: 0;
+  place-items: center;
+  background: radial-gradient(ellipse at 80% 8%, #20494a, transparent 64%);
+}
+
+main {
+  box-sizing: border-box;
+  width: min(100%, 70rem);
+  padding: 3rem clamp(1.5rem, 7vw, 5rem);
+}
+
+.brand {
+  margin: 0 0 3.5rem;
+  font-size: 1rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #a4e3d3;
+}
+
+.brand span {
+  font-weight: 500;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(2.8rem, 7.5vw, 6.5rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+}
+
+.message {
+  margin: 1.5rem 0 0;
+  color: #dae4ec;
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
