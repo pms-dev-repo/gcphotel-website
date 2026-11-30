@@ -31,8 +31,9 @@ button { cursor: pointer; }
   gap: 1rem 2rem;
   padding-block: 1.1rem;
 }
-.brand { display: inline-block; font-size: 1.8rem; font-weight: 850; letter-spacing: .12em; line-height: 1; text-decoration: none; }
-.brand span, h1 span { color: var(--blue); }
+.brand { display: inline-block; letter-spacing: .12em; line-height: 1; text-decoration: none; }
+.brand img { display: block; width: 6.5rem; height: auto; }
+h1 span { color: var(--blue); }
 .brand small { display: block; margin-top: .4rem; font-size: .63rem; font-weight: 650; text-transform: uppercase; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; font-size: .92rem; font-weight: 600; }
 .site-header nav a { text-decoration: none; }
@@ -145,7 +146,7 @@ th { color: var(--muted); font-weight: 600; }
 .demo .lead { color: #e0e5ee; }
 .demo .button { margin-top: .8rem; }
 .footer { font-size: .85rem; color: var(--muted); }
-.footer .brand { color: var(--navy); }
+.footer .brand img { width: 4.5rem; }
 dialog { width: min(32rem, calc(100% - 2rem)); border: 1px solid var(--border); border-radius: .75rem; padding: 1.4rem; color: var(--navy); }
 dialog h2 { font-size: 1.6rem; }
 dialog p { margin-block: 1rem; }
