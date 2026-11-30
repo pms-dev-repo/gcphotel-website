@@ -3,16 +3,150 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="GCP Hotel's commercial website is under construction.">
-  <meta name="robots" content="noindex, follow">
-  <title>GCP Hotel | Under construction</title>
-  <link rel="stylesheet" href="/styles.css">
+  <meta name="description" content="GCP connects hotel operations and guest communications with OPERA Cloud through OHIP. Explore the Front Office workspace.">
+  <meta name="theme-color" content="#30364c">
+  <title>GCP Hotel | Connected Hotel Operations</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="preview.js" type="module"></script>
 </head>
 <body>
-  <main>
-    <p class="brand">GCP <span>Hotel</span></p>
-    <h1>Under construction.</h1>
-    <p class="message">Our new website is on the way.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell site-header">
+    <a class="brand" href="#main">GCP<span>.</span><small>Guest Communication Platform</small></a>
+    <nav aria-label="Main navigation">
+      <a href="#platform">Platform</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#integrations">Integrations</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="button" href="#demo" data-demo>Request a demo</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell">
+        <p class="eyebrow">Purpose-built for OPERA Cloud</p>
+        <h1 id="hero-title">Your PMS. Your guests.<br><span>One connected workspace.</span></h1>
+        <p class="lead">Simplify hotel operations and personalize guest communications with a modular platform built for Front Office teams.</p>
+        <div class="actions">
+          <a class="button" href="#demo" data-demo>Request a demo</a>
+          <a class="button secondary" href="#platform">Explore the platform</a>
+        </div>
+
+        <section class="window" id="platform" aria-label="Interactive product preview">
+          <div class="window-caption"><span aria-hidden="true">● ● ●</span> Interactive product preview</div>
+          <div class="app-header"><strong>GCP.</strong><span>Demo Property</span><span>Front Office</span></div>
+          <div class="workspace">
+            <nav class="sidebar" aria-label="Preview views" hidden></nav>
+            <div class="screen">
+              <h2 id="screen-title" tabindex="-1">Dashboard</h2>
+              <p class="muted">Demo property · Fictional data</p>
+              <div id="screen-content">
+                <dl class="stats">
+                  <div><dt>Arrivals</dt><dd>24</dd></div>
+                  <div><dt>Departures</dt><dd>18</dd></div>
+                  <div><dt>In-house</dt><dd>142</dd></div>
+                </dl>
+                <table>
+                  <caption>Today’s guest activity</caption>
+                  <thead><tr><th scope="col">Reservation</th><th scope="col">Guest</th><th scope="col">Room</th><th scope="col">Status</th></tr></thead>
+                  <tbody>
+                    <tr><td>DEMO-01</td><td>Sample A</td><td>101</td><td><span class="pill">Arrival</span></td></tr>
+                    <tr><td>DEMO-02</td><td>Sample B</td><td>204</td><td><span class="pill">Arrival</span></td></tr>
+                    <tr><td>DEMO-03</td><td>Sample C</td><td>302</td><td><span class="pill">Departure</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+    <p class="strip">OPERA Cloud <span aria-hidden="true">·</span> OHIP integration <span aria-hidden="true">·</span> Cloud-based platform</p>
+
+    <section class="shell section centered" id="solutions">
+      <p class="eyebrow">The platform</p>
+      <h2>Everything your front desk needs.<br>In one workspace.</h2>
+      <p class="lead">Extend your PMS with specialized tools designed around everyday hotel workflows.</p>
+      <div class="cards modules">
+        <article id="letters"><span class="symbol" aria-hidden="true">✉</span><h3>Guest Letters</h3><p>Create personalized welcome and departure letters using reservation data.</p></article>
+        <article id="sms"><span class="symbol" aria-hidden="true">▤</span><h3>Guest SMS</h3><p>Prepare personalized guest text messages for configured messaging services.</p></article>
+        <article id="folios"><span class="symbol" aria-hidden="true">▧</span><h3>Guest Folios</h3><p>Retrieve available folio information and prepare billing documents.</p></article>
+        <article id="templates"><span class="symbol" aria-hidden="true">✎</span><h3>Template Studio</h3><p>Create and manage reusable hotel-branded communication templates.</p></article>
+        <article id="transportation"><span class="symbol" aria-hidden="true">↔</span><h3>Guest Transportation</h3><p>Organize guest arrivals, departures and transfer arrangements.</p></article>
+        <article id="check-in"><span class="symbol" aria-hidden="true">▣</span><h3>Digital Pre-Check-In</h3><p>Prepare guest information before arrival. This module is in development.</p></article>
+        <article id="reports"><span class="symbol" aria-hidden="true">▥</span><h3>Reports</h3><p>Access operational reporting from a centralized workspace.</p></article>
+        <article id="administration"><span class="symbol" aria-hidden="true">⚙</span><h3>Administration</h3><p>Manage property configuration, enabled modules and authorized access.</p></article>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="letters-title">
+      <div class="shell section split">
+        <div>
+          <p class="eyebrow">Personalized guest communications</p>
+          <h2 id="letters-title">From reservation data to personalized documents.</h2>
+          <p>Reduce repetitive work and create consistent, hotel-branded guest communications with reservation information and reusable templates.</p>
+        </div>
+        <div class="workflow">
+          <h3>Guest Letters workflow</h3>
+          <ol>
+            <li>Select reservations from OPERA Cloud</li>
+            <li>Choose your hotel template</li>
+            <li>Generate and preview guest letters</li>
+            <li>Prepare documents for delivery</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section centered" id="integrations">
+      <p class="eyebrow">Connected by design</p>
+      <h2>Built to complement OPERA Cloud.</h2>
+      <p class="lead">GCP works alongside your property management system through the Oracle Hospitality Integration Platform (OHIP).</p>
+      <ol class="integration" aria-label="Integration components">
+        <li><strong>OPERA Cloud</strong><small>Property management system</small></li>
+        <li><strong>OHIP</strong><small>Integration platform</small></li>
+        <li><strong>GCP.</strong><small>Hotel workspace</small></li>
+      </ol>
+      <div class="cards benefits">
+        <article><h3>Modular by design</h3><p>Enable the capabilities that fit your property’s operations.</p></article>
+        <article><h3>Property-specific configuration</h3><p>Adapt branding, templates and workflows to each hotel.</p></article>
+        <article><h3>Cloud-based access</h3><p>Access your configured workspace through a web browser.</p></article>
+      </div>
+    </section>
+
+    <section class="band" id="about">
+      <div class="shell section split">
+        <div>
+          <p class="eyebrow">Hospitality expertise</p>
+          <h2>Real hotel experience.<br>Purpose-built technology.</h2>
+        </div>
+        <p>Developed by PMS Consulting &amp; Support, GCP combines practical hotel operations knowledge with Oracle Hospitality integration expertise to support the work of your Front Office team.</p>
+      </div>
+    </section>
+
+    <section class="demo centered" id="demo">
+      <div class="shell section">
+        <h2>See what GCP can do for your property.</h2>
+        <p class="lead">Explore how GCP can complement your OPERA Cloud environment and support your Front Office team.</p>
+        <p>Personalized demo requests are currently unavailable.</p>
+        <a class="button secondary" href="#platform">Try the interactive preview</a>
+      </div>
+    </section>
   </main>
+
+  <footer class="shell footer">
+    <div><a class="brand" href="#main">GCP<span>.</span></a><p>A product by PMS Consulting &amp; Support</p></div>
+    <p>© 2026 Guest Communication Platform</p>
+  </footer>
+
+  <dialog id="demo-dialog" aria-labelledby="demo-dialog-title">
+    <h2 id="demo-dialog-title">Request a demo</h2>
+    <p>Personalized demo requests are currently unavailable. You can explore the Front Office workspace using fictional data.</p>
+    <div class="actions">
+      <a class="button" href="#platform" id="demo-preview">Explore the preview</a>
+      <form method="dialog"><button class="button secondary" autofocus>Close</button></form>
+    </div>
+  </dialog>
 </body>
 </html>

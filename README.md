@@ -1,5 +1,7 @@
 # GCP Hotel website
 
-Temporary public page for www.gcphotel.net. The commercial website can be developed here independently of the GCP application.
+Commercial site for www.gcphotel.net, maintained separately from the GCP application.
 
-The site lives in `site/` and has no build step. The Dockerfile serves it on port 8080 with NGINX for deployment to the `gcphotel-website` service on Cloud Run in `us-east4`.
+The site lives in `site/` and has no install or build step. Serve that directory over HTTP for local testing. The Dockerfile serves the same files on port 8080 with NGINX for the `gcphotel-website` Cloud Run service in `us-east4`.
+
+The product preview uses fictional data and runs in the browser. Demo request links explain current availability and lead to the preview. The site has no demo intake endpoint and collects no demo information.
