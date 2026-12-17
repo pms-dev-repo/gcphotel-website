@@ -1,7 +1,9 @@
-# GCP Hotel website
+# GCP commercial website
 
-Commercial site for www.gcphotel.net, maintained separately from the GCP application.
+The existing Cloud Run service serves Enterprise at / and /enterprise/, plus /premium/ and /connected/. Each route renders the shared Jinja template with its original theme. Product WebPs come from the isolated GCP Hotel interfaces.
 
-The site lives in `site/` and has no install or build step. Serve that directory over HTTP for local testing. The Dockerfile serves the same files on port 8080 with NGINX for the `gcphotel-website` Cloud Run service in `us-east4`.
+Install requirements.txt and run python -m unittest. Tests mock SMTP. Run python server.py locally for static review. Only the two public HTTPS origins can submit production inquiries.
 
-The product preview uses fictional data and runs in the browser. Demo request links explain current availability and lead to the preview. The site has no demo intake endpoint and collects no demo information.
+The runtime reads WEBSITE_SMTP_PASSWORD from Secret Manager. Never put credentials into the build or local files. The existing main branch trigger builds the container. Pin traffic to the current revision before a release, verify the tagged candidate, then promote it explicitly.
+
+Contact throttling and ten-minute duplicate suppression are local to a process. State resets on cold starts and is independent across instances. SMTP acceptance does not guarantee inbox placement.

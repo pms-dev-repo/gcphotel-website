@@ -1,1 +1,6 @@
-.git
+*
+!Dockerfile
+!requirements.txt
+!server.py
+!site/
+!site/**

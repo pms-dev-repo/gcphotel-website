@@ -1,152 +1,50 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="GCP connects hotel operations and guest communications with OPERA Cloud through OHIP. Explore the Front Office workspace.">
-  <meta name="theme-color" content="#30364c">
-  <title>GCP Hotel | Connected Hotel Operations</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="preview.js" type="module"></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="shell site-header">
-    <a class="brand" href="#main"><img src="gcp-logo.svg" alt="GCP" width="742" height="223"><small>Guest Communication Platform</small></a>
-    <nav aria-label="Main navigation">
-      <a href="#platform">Platform</a>
-      <a href="#solutions">Solutions</a>
-      <a href="#integrations">Integrations</a>
-      <a href="#about">About</a>
-    </nav>
-    <a class="button" href="#demo" data-demo>Request a demo</a>
-  </header>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GCP {{ Title }} | Guest Communication Platform for OPERA Cloud</title><meta name="description" content="Explore hotel transportation, personalized guest communications and mobile Guest Area with GCP for Oracle OPERA Cloud."><link rel="icon" href="/gcp-logo.svg"><link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/contact.css"><script defer src="/site.js"></script><link rel="canonical" href="https://gcphotel.net/">
+<meta name="robots" content="{{ robots }}">
+<meta property="og:title" content="GCP {{ Title }} | Guest Communication Platform">
+<meta property="og:description" content="Connect hotel teams and guests with GCP for Oracle OPERA Cloud.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://gcphotel.net/">
+<meta property="og:image" content="https://gcphotel.net/assets/screenshots/dashboard.webp"></head>
+<body class="{{ theme }}" id="home"><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a href="#home"><img class="logo" src="/gcp-logo.svg" alt="GCP"></a><button class="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#platform">Platform</a><details><summary>Solutions</summary><div><a href="#transport">Guest Transportation</a><a href="#sms">Guest SMS</a><a href="#letters">Guest Letters</a><a href="#folios">Guest Folios</a><a href="#studio">Template Studio</a></div></details><a href="#guest">Guest Area</a><a href="#integrations">Integrations</a><a href="#contact">Contact</a></nav>
+<label class="experience">Website Experience
+<select id="experience">{% for name in themes %}<option value="{{name}}" {% if name==theme %}selected{% endif %}>{{ name.title() }}</option>{% endfor %}</select></label><a class="cta" href="https://gcp-demo-dpxmwzj3w6c8gvz4pnhyrw.streamlit.app/" target="_blank" rel="noopener">Launch Live Demo <span aria-hidden="true">↗</span></a></div></header>
+<main id="main"><section class="hero"><div class="wrap lead"><div class="intro"><small>Guest Communication Platform</small>
+<h1>Connected hotel operations. <em>Exceptional guest experiences.</em></h1><p>Extend the power of OPERA Cloud with a unified platform designed for hotel teams and their guests.</p>
+<div class="actions"><a class="cta" href="https://gcp-demo-dpxmwzj3w6c8gvz4pnhyrw.streamlit.app/" target="_blank" rel="noopener">Launch Live Demo <span aria-hidden="true">↗</span></a><a class="secondary" href="#platform">Explore the Platform <span aria-hidden="true">→</span></a></div></div>
+<div class="pair"><a class="zoom" href="/assets/screenshots/dashboard.webp" aria-label="Enlarge Dashboard with revenue cards"><img class="dashboard" src="/assets/screenshots/dashboard.webp" alt="Dashboard with revenue cards screenshot" loading="eager"></a><a class="zoom" href="/assets/screenshots/welcome.webp" aria-label="Enlarge Welcome"><img class="welcome" src="/assets/screenshots/welcome.webp" alt="GCP Hotel guest welcome screen" loading="eager"></a></div></div></section>
+<div id="platform"><div class="wrap features"><a href="#transport"><b>Hotel operations</b><span>Plan airport transfers</span></a><a href="#letters"><b>Guest communications</b><span>Personalize letters and SMS</span></a><a href="#guest"><b>Guest Area</b><span>Bring stay details to mobile</span></a></div></div>
+<section id="guest"><div class="wrap row"><div class="copy"><small>GCP Guest Area</small><h2>Your hotel. In your guest's hands.</h2><p>Deliver a personalized digital experience that connects guests with their stay, directly from their mobile devices.</p><ul class="highlights"><li>Mobile-first access with no app download</li><li>A welcome screen with your hotel’s branding</li><li>Reservation details and a digital folio</li></ul><p class="note">Live folio access is planned.</p></div>
+<div class="phones"><figure><a class="zoom" href="/assets/screenshots/welcome.webp" aria-label="Enlarge Welcome"><img class="welcome" src="/assets/screenshots/welcome.webp" alt="GCP Hotel guest welcome screen" loading="lazy"></a><figcaption>Welcome</figcaption></figure><figure><a class="zoom" href="/assets/screenshots/reservation.webp" aria-label="Enlarge My Reservation"><img class="reservation" src="/assets/screenshots/reservation.webp" alt="GCP Hotel reservation and guest details" loading="lazy"></a><figcaption>My Reservation</figcaption></figure><figure><a class="zoom" href="/assets/screenshots/digital.webp" aria-label="Enlarge Digital Folio"><img class="digital" src="/assets/screenshots/digital.webp" alt="GCP Hotel digital folio" loading="lazy"></a><figcaption>Digital Folio</figcaption></figure></div></div></section>
+<div class="modules"><section id="transport" class="module"><div class="wrap row"><div class="copy"><small>Guest Transportation</small><h2>Every transfer. One clear timeline.</h2><p>Coordinate airport pickups and drop-offs from a centralized transportation workspace. Visualize scheduled transfers throughout the day and keep your hotel team aligned with guest arrivals and departures.</p><ul class="highlights"><li>Track arrivals, departures and flight details</li><li>Schedule pickups and drop-offs by vehicle and driver</li><li>See transfer status on a single timeline</li><li>Connect to OPERA Cloud through OHIP</li></ul><div class="tabs"><button aria-pressed="true" data-img="timeline">Timeline</button><button aria-pressed="false" data-img="arrivals">Arrivals</button><button aria-pressed="false" data-img="departures">Departures</button><button aria-pressed="false" data-img="assignment">Transfer Assignment</button></div></div><div class="screen"><a class="zoom" href="/assets/screenshots/timeline.webp" aria-label="Enlarge transportation timeline"><img class="timeline" src="/assets/screenshots/timeline.webp" alt="GCP Hotel transfer timeline with assigned drivers, vehicle schedules, airport pickups and drop-offs" loading="lazy"></a></div></div></section>
+<section id="sms" class="module"><div class="wrap row"><div class="copy"><small>Guest SMS</small><h2>The right message. At the right moment.</h2><p>Connect with your guests through personalized SMS communications, from arrival to departure and beyond.</p><ul class="highlights"><li>Select guests from hotel reservations</li><li>Personalize messages with guest and hotel names</li><li>Preview departure messages before sending</li></ul><p class="note">The phone illustrates receipt. Sender names vary by destination.</p></div><div class="screen"><a class="zoom" href="/assets/screenshots/sms.webp" aria-label="Enlarge Guest SMS"><img class="sms" src="/assets/screenshots/sms.webp" alt="GCP Hotel departure SMS for Theo Mercer with the personalized preview" loading="lazy"></a><figure class="handset" aria-label="Illustration of an incoming SMS">
+<div class="status"><b>9:41</b><i></i><svg width="36" height="10" viewBox="0 0 36 10" aria-hidden="true"><path fill="currentColor" d="M0 9V7h2v2zm3 0V5h2v4zm3 0V3h2v6zm3 0V1h2v8zM13 3Q18 -1 23 3L18 9Z"/><rect x="25" y="2" rx="1" width="10" height="6" fill="currentColor"/></svg></div>
+<div class="sender"><span aria-hidden="true">‹</span><img src="/gcp-logo.svg" alt=""><b>GCP Hotel</b></div>
+<div class="stamp">Text Message • SMS<br>Today 9:41 AM</div>
+<div class="bubble">Dear Theo,
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="shell">
-        <p class="eyebrow">Purpose-built for OPERA Cloud</p>
-        <h1 id="hero-title">Your PMS. Your guests.<br><span>One connected workspace.</span></h1>
-        <p class="lead">Simplify hotel operations and personalize guest communications with a modular platform built for Front Office teams.</p>
-        <div class="actions">
-          <a class="button" href="#demo" data-demo>Request a demo</a>
-          <a class="button secondary" href="#platform">Explore the platform</a>
-        </div>
+Thank you for staying at GCP Hotel. We hope you had a wonderful experience and look forward to welcoming you back soon.
 
-        <section class="window" id="platform" aria-label="Interactive product preview">
-          <div class="window-caption"><span aria-hidden="true">● ● ●</span> Interactive product preview</div>
-          <div class="app-header"><strong>GCP.</strong><span>Demo Property</span><span>Front Office</span></div>
-          <div class="workspace">
-            <nav class="sidebar" aria-label="Preview views" hidden></nav>
-            <div class="screen">
-              <h2 id="screen-title" tabindex="-1">Dashboard</h2>
-              <p class="muted">Demo property · Fictional data</p>
-              <div id="screen-content">
-                <dl class="stats">
-                  <div><dt>Arrivals</dt><dd>24</dd></div>
-                  <div><dt>Departures</dt><dd>18</dd></div>
-                  <div><dt>In-house</dt><dd>142</dd></div>
-                </dl>
-                <table>
-                  <caption>Today’s guest activity</caption>
-                  <thead><tr><th scope="col">Reservation</th><th scope="col">Guest</th><th scope="col">Room</th><th scope="col">Status</th></tr></thead>
-                  <tbody>
-                    <tr><td>DEMO-01</td><td>Sample A</td><td>101</td><td><span class="pill">Arrival</span></td></tr>
-                    <tr><td>DEMO-02</td><td>Sample B</td><td>204</td><td><span class="pill">Arrival</span></td></tr>
-                    <tr><td>DEMO-03</td><td>Sample C</td><td>302</td><td><span class="pill">Departure</span></td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-    <p class="strip">OPERA Cloud <span aria-hidden="true">·</span> OHIP integration <span aria-hidden="true">·</span> Cloud-based platform</p>
-
-    <section class="shell section centered" id="solutions">
-      <p class="eyebrow">The platform</p>
-      <h2>Everything your front desk needs.<br>In one workspace.</h2>
-      <p class="lead">Extend your PMS with specialized tools designed around everyday hotel workflows.</p>
-      <div class="cards modules">
-        <article id="letters"><span class="symbol" aria-hidden="true">✉</span><h3>Guest Letters</h3><p>Create personalized welcome and departure letters using reservation data.</p></article>
-        <article id="sms"><span class="symbol" aria-hidden="true">▤</span><h3>Guest SMS</h3><p>Prepare personalized guest text messages for configured messaging services.</p></article>
-        <article id="folios"><span class="symbol" aria-hidden="true">▧</span><h3>Guest Folios</h3><p>Retrieve available folio information and prepare billing documents.</p></article>
-        <article id="templates"><span class="symbol" aria-hidden="true">✎</span><h3>Template Studio</h3><p>Create and manage reusable hotel-branded communication templates.</p></article>
-        <article id="transportation"><span class="symbol" aria-hidden="true">↔</span><h3>Guest Transportation</h3><p>Organize guest arrivals, departures and transfer arrangements.</p></article>
-        <article id="check-in"><span class="symbol" aria-hidden="true">▣</span><h3>Digital Pre-Check-In</h3><p>Prepare guest information before arrival. This module is in development.</p></article>
-        <article id="reports"><span class="symbol" aria-hidden="true">▥</span><h3>Reports</h3><p>Access operational reporting from a centralized workspace.</p></article>
-        <article id="administration"><span class="symbol" aria-hidden="true">⚙</span><h3>Administration</h3><p>Manage property configuration, enabled modules and authorized access.</p></article>
-      </div>
-    </section>
-
-    <section class="band" aria-labelledby="letters-title">
-      <div class="shell section split">
-        <div>
-          <p class="eyebrow">Personalized guest communications</p>
-          <h2 id="letters-title">From reservation data to personalized documents.</h2>
-          <p>Reduce repetitive work and create consistent, hotel-branded guest communications with reservation information and reusable templates.</p>
-        </div>
-        <div class="workflow">
-          <h3>Guest Letters workflow</h3>
-          <ol>
-            <li>Select reservations from OPERA Cloud</li>
-            <li>Choose your hotel template</li>
-            <li>Generate and preview guest letters</li>
-            <li>Prepare documents for delivery</li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section class="shell section centered" id="integrations">
-      <p class="eyebrow">Connected by design</p>
-      <h2>Built to complement OPERA Cloud.</h2>
-      <p class="lead">GCP works alongside your property management system through the Oracle Hospitality Integration Platform (OHIP).</p>
-      <ol class="integration" aria-label="Integration components">
-        <li><strong>OPERA Cloud</strong><small>Property management system</small></li>
-        <li><strong>OHIP</strong><small>Integration platform</small></li>
-        <li><strong>GCP.</strong><small>Hotel workspace</small></li>
-      </ol>
-      <div class="cards benefits">
-        <article><h3>Modular by design</h3><p>Enable the capabilities that fit your property’s operations.</p></article>
-        <article><h3>Property-specific configuration</h3><p>Adapt branding, templates and workflows to each hotel.</p></article>
-        <article><h3>Cloud-based access</h3><p>Access your configured workspace through a web browser.</p></article>
-      </div>
-    </section>
-
-    <section class="band" id="about">
-      <div class="shell section split">
-        <div>
-          <p class="eyebrow">Hospitality expertise</p>
-          <h2>Real hotel experience.<br>Purpose-built technology.</h2>
-        </div>
-        <p>Developed by PMS Consulting &amp; Support, GCP combines practical hotel operations knowledge with Oracle Hospitality integration expertise to support the work of your Front Office team.</p>
-      </div>
-    </section>
-
-    <section class="demo centered" id="demo">
-      <div class="shell section">
-        <h2>See what GCP can do for your property.</h2>
-        <p class="lead">Explore how GCP can complement your OPERA Cloud environment and support your Front Office team.</p>
-        <p>Personalized demo requests are currently unavailable.</p>
-        <a class="button secondary" href="#platform">Try the interactive preview</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="shell footer">
-    <div><a class="brand" href="#main"><img src="gcp-logo.svg" alt="GCP" width="742" height="223"></a><p>A product by PMS Consulting &amp; Support</p></div>
-    <p>© 2026 Guest Communication Platform</p>
-  </footer>
-
-  <dialog id="demo-dialog" aria-labelledby="demo-dialog-title">
-    <h2 id="demo-dialog-title">Request a demo</h2>
-    <p>Personalized demo requests are currently unavailable. You can explore the Front Office workspace using fictional data.</p>
-    <div class="actions">
-      <a class="button" href="#platform" id="demo-preview">Explore the preview</a>
-      <form method="dialog"><button class="button secondary" autofocus>Close</button></form>
-    </div>
-  </dialog>
-</body>
-</html>
+Warm regards,
+GCP Hotel</div>
+<div class="compose" aria-hidden="true">＋ <span>Text Message</span></div>
+</figure></div></div></section>
+<section id="letters" class="module"><div class="wrap row"><div class="copy"><small>Guest Letters</small><h2>Personalized communications, without the manual work.</h2><p>Create professional, personalized guest communications using hotel reservation information and reusable document templates.</p><ul class="highlights"><li>Prepare welcome and departure letters in bulk</li><li>Use templates from Template Studio</li><li>Preview letters and download Word or PDF files</li></ul><div class="tabs"><button aria-pressed="true" data-img="letters">Guest Letters</button><button aria-pressed="false" data-img="preview">Document Preview</button></div></div><div class="screen"><a class="zoom" href="/assets/screenshots/letters.webp" aria-label="Enlarge Guest Letters"><img class="letters" src="/assets/screenshots/letters.webp" alt="Guest Letters screenshot" loading="lazy"></a><a class="zoom paper" href="/assets/screenshots/letter.webp" aria-label="Enlarge GCP Hotel arrival letter for Mateo Vale"><img loading="lazy" src="/assets/screenshots/letter.webp" alt="GCP Hotel arrival letter for Mateo Vale"></a></div></div></section>
+<section id="folios" class="module"><div class="wrap row"><div class="copy"><small>Guest Folios</small><h2>Simplify the guest billing experience.</h2><p>Provide hotel teams with a centralized workspace for accessing and managing guest folios, supporting a more connected digital guest experience.</p><ul class="highlights"><li>Find issued folios by date or folio number</li><li>Review charges and payments in a PDF statement</li></ul></div><div class="screen"><a class="zoom" href="/assets/screenshots/folios.webp" aria-label="Enlarge Guest Folios"><img class="folios" src="/assets/screenshots/folios.webp" alt="Guest Folios screenshot" loading="lazy"></a><a class="zoom paper" href="/assets/screenshots/bill.webp" aria-label="Enlarge GCP Hotel folio statement for Nora Finch"><img loading="lazy" src="/assets/screenshots/bill.webp" alt="GCP Hotel folio statement for Nora Finch"></a></div></div></section>
+<section id="studio" class="module"><div class="wrap row"><div class="copy"><small>Template Studio</small><h2>Your brand. Your templates. Your communications.</h2><p>Create and manage reusable communication templates that reflect your hotel's identity and simplify everyday guest communications.</p><ul class="highlights"><li>Insert guest and reservation fields</li><li>Preview a letter as you edit</li></ul></div><div class="screen"><a class="zoom" href="/assets/screenshots/studio.webp" aria-label="Enlarge Template Studio"><img class="studio" src="/assets/screenshots/studio.webp" alt="Template Studio screenshot" loading="lazy"></a></div></div></section></div>
+<section id="integrations"><div class="wrap row"><div><small>Connected platform</small><h2>Built to extend Oracle OPERA Cloud.</h2></div><div><p>GCP uses the Oracle Hospitality Integration Platform (OHIP) to bring reservation details into hotel workflows, from airport pickups to personalized letters.</p><p>The Front Desk Workspace supports daily operations. Its multi-chain, multi-property architecture keeps each hotel’s branding and settings distinct. Guest Area shows how those stay details can reach guests on mobile.</p></div></div></section>
+<section id="contact"><small>Contact</small><h2>Talk to our team.</h2>
+<p>Tell us about your hotel or email <a href="mailto:soporte@pmsconsulting.cl">soporte@pmsconsulting.cl</a>.</p>
+<form id="inquiry">
+{% for key,(label,limit,kind) in fields.items() %}
+<label>{{label}}{% if key in required %} *{% endif %}
+<input type="{{kind}}" name="{{key}}" maxlength="{{limit}}" {% if key in required %}required{% endif %} {% if kind=='number' %}min="1" max="99999"{% endif %}></label>
+{% endfor %}
+<fieldset><legend>Interested Modules</legend>{% for module in modules %}<label><input type="checkbox" name="modules" value="{{module}}">{{module}}</label>{% endfor %}</fieldset>
+<label class="full">Message *<textarea required name="message" rows="5" maxlength="4000"></textarea></label>
+<label hidden>Leave blank<input name="website" tabindex="-1" autocomplete="off"></label>
+<button class="cta" type="submit">Send Inquiry</button>
+<div role="status" class="full"></div>
+</form></section></main>
+<footer class="wrap bar"><a href="#home"><img class="logo" src="/gcp-logo.svg" alt="GCP home"></a><span>GCP {{ Title }}</span><a href="#home">Back to top ↑</a></footer>
+<dialog aria-label="Product screenshot"><button aria-label="Close screenshot">×</button><img alt=""></dialog></body></html>
