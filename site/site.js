@@ -51,7 +51,7 @@ form.onsubmit=async e=>{
   form.reset()
   statusBox.textContent='Thank you for contacting GCP.\nYour inquiry has been submitted successfully. Our team will get back to you shortly.'
  }catch{
-  statusBox.textContent='We were unable to submit your inquiry. Please try again or contact us directly at soporte@pmsconsulting.cl.'
+  statusBox.textContent='We were unable to submit your inquiry. Please try again shortly.'
  }finally{
   submit.disabled=false
   submit.textContent='Send Inquiry'
