@@ -22,3 +22,4 @@ section,#platform{scroll-margin-top:82px}
 @media(max-width:1150px){header .wrap{width:96%}header .logo{width:80px}header .bar{font-size:13px}header .cta{padding:11px}}
 @media(max-width:960px){.experience{margin-left:auto}header .cta,header .menu{margin-left:0}}
 @media(max-width:570px){header .bar{width:91%}header .cta{display:none}header .logo{width:70px}#inquiry{grid-template-columns:1fr}.experience{font-size:10px;margin:auto}.experience select{font-size:13px}}
+.module .screen{width:100%}.connected .module{scroll-margin-top:82px}
